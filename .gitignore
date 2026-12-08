@@ -1,0 +1,5 @@
+# Harness output: kept locally, never committed
+/runs/
+/fixtures/
+__pycache__/
+.pytest_cache/

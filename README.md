@@ -2,7 +2,7 @@
 
 EVGA is a benchmark and learned validator for AI-generated 3D game assets. It measures what happens when a generated asset is put into a real game engine, then trains a model to predict those results without running the full engine pipeline.
 
-> **Status: planning.** Nothing described here has been built yet. This README describes the intended end-to-end system for a Master's thesis project.
+> **Status: early development.** A first version of the [engine harness](harness/README.md) works on test meshes. Everything else here describes the intended end-to-end system for a Master's thesis project.
 
 ## Why
 
@@ -38,7 +38,7 @@ flowchart TD
 
 ### 2. Engine harness
 
-A scripted, headless import into a pinned engine version that logs every warning and error. Unreal Engine 5 with editor Python is the working assumption.
+A scripted, headless import into a pinned engine version that logs every warning and error. It uses Unreal Engine 5.8.4 with editor Python. See [harness/README.md](harness/README.md) for what works today.
 
 ### 3. Readiness vector
 
@@ -130,8 +130,7 @@ Timings are estimates.
 
 ## Open decisions
 
-- Engine and exact version
-- Available GPU, which determines which generators can run locally
+- Access to a GPU with 24 GB or more, since the local RTX 4070 SUPER (12 GB) cannot run every candidate generator
 - Final generator set, including any license restrictions
 - Defect thresholds and their downstream costs
 
