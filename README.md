@@ -2,7 +2,7 @@
 
 EVGA is a benchmark and learned validator for AI-generated 3D game assets. It measures what happens when a generated asset is put into a real game engine, then trains a model to predict those results without running the full engine pipeline.
 
-> **Status: early development.** A first version of the [engine harness](harness/README.md) works on test meshes. Everything else here describes the intended end-to-end system for a Master's thesis project.
+> **Status: early development.** The [engine harness](harness/README.md) works on test meshes, and the [readiness flag catalog](docs/warning-flags.md) lists the Unreal warnings and measured flags it can record. Everything else here describes the intended end-to-end system for a Master's thesis project.
 
 ## Why
 
